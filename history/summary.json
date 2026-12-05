@@ -4,19 +4,20 @@
     "url": "https://robolyst.org",
     "icon": "https://icons.duckduckgo.com/ip3/robolyst.org.ico",
     "slug": "robolyst",
-    "status": "down",
+    "status": "up",
     "uptime": "99.93%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.57%",
-    "uptimeMonth": "99.90%",
+    "uptimeDay": "99.73%",
+    "uptimeWeek": "99.53%",
+    "uptimeMonth": "99.89%",
     "uptimeYear": "99.93%",
-    "time": 425,
-    "timeDay": 398,
-    "timeWeek": 407,
-    "timeMonth": 413,
-    "timeYear": 425,
+    "time": 424,
+    "timeDay": 388,
+    "timeWeek": 404,
+    "timeMonth": 412,
+    "timeYear": 424,
     "dailyMinutesDown": {
-      "2026-12-03": 43
+      "2026-12-03": 43,
+      "2026-12-05": 4
     }
   }
 ]
